@@ -13,8 +13,8 @@ Earlier work used a 20-stage RC ladder to model the electrode–tissue interface
 | Circuit | Transimpedance | Interference voltage (calculated, V = I × Z) | Reduction |
 |---|---|---|---|
 | No compensation | ~1 Ω | ~200 µV | – |
-| 3-stage RC ladder | ~0.15 Ω | ~30 µV | ~86% (about 8×) |
-| 2-stage RC ladder | ~0.17 Ω | ~34 µV | ~85% (about 7×) |
+| 3-stage RC ladder | ~0.15 Ω | ~30 µV | ~85% (about 6.7×) |
+| 2-stage RC ladder | ~0.17 Ω | ~34 µV | ~83% (about 5.9×) |
 
 The 3-stage ladder reduced the electrode imbalance from about 20% to about 3%.
 
