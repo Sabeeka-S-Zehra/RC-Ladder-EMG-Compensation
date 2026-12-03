@@ -19,6 +19,8 @@ Earlier work used a 20-stage RC ladder to model the electrode–tissue interface
 The 3-stage ladder reduced the electrode imbalance from about 20% to about 3%.
 
 ## What this repository will contain
+**Simulation:** [rc_ladder_simulation.ipynb](rc_ladder_simulation.ipynb) rebuilds the circuit in Python and reproduces the thesis results.
+
 - A circuit model of an imbalanced tripolar cuff using my measured electrode values
 - Simulation of 2- and 3-stage RC ladder compensation across 500 Hz to 10 kHz
 - Before-and-after plots of the interference
